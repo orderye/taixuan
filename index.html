@@ -1,64 +1,83 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>太玄经 · 卜卦占筮</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231A1A2E'/><text x='50' y='70' font-size='56' text-anchor='middle' fill='%23C4A062' font-family='Kaiti,serif'>%E7%8E%84</text></svg>">
-  <link rel="stylesheet" href="css/app.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="西汉扬雄《太玄经》象数占筮与典籍研读应用：完整收录八十一首、七百二十九赞及历代五家全注，支持揲蓍法与硬币法起卦。">
+  <title>太玄经 · 象数占筮与五家全注</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23181829'/><text x='50' y='71' font-size='56' text-anchor='middle' fill='%23D4B26A' font-family='STKaiti,Kaiti,serif'>%E7%8E%84</text></svg>">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('taixuanTheme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/base.css">
+  <link rel="stylesheet" href="src/styles/layout.css">
+  <link rel="stylesheet" href="src/styles/pages.css">
 </head>
 <body>
   <div id="app">
-    <header id="back-bar" class="back-bar" style="display:none">
-      <button class="back-btn" data-act="goBack">‹ 返回</button>
-      <span class="back-title"></span>
+    <header class="top-nav">
+      <div class="top-nav-inner">
+        <a class="brand-link" href="#/" data-route="/">
+          <span class="brand-seal">玄</span>
+          <span class="brand-text">
+            <span class="brand-name">太玄经</span>
+            <span class="brand-sub">八十一首 · 七百二十九赞</span>
+          </span>
+        </a>
+
+        <nav class="desktop-links" aria-label="主导航">
+          <a class="nav-link" href="#/" data-route="/" data-nav="home">首页</a>
+          <a class="nav-link" href="#/divine" data-route="/divine" data-nav="divine">起卦占筮</a>
+          <a class="nav-link" href="#/browse" data-route="/browse" data-nav="browse">典籍全览</a>
+          <a class="nav-link" href="#/history" data-route="/history" data-nav="history">占筮记录</a>
+          <a class="nav-link" href="#/about" data-route="/about" data-nav="about">关于太玄</a>
+        </nav>
+
+        <div class="top-actions">
+          <button type="button" class="theme-btn" id="theme-toggle">☾ 玄夜</button>
+        </div>
+      </div>
     </header>
+
+    <div id="back-bar" class="back-bar hidden">
+      <button type="button" class="back-btn" id="back-btn">‹ 返回</button>
+      <span class="back-title" id="back-title"></span>
+    </div>
 
     <main id="page-container"></main>
 
-    <nav id="tab-bar" class="tab-bar">
-      <div class="tab-bar-bg"></div>
+    <nav class="tab-bar" aria-label="移动端导航">
       <div class="tab-bar-inner">
-        <button class="tab-item" data-key="index" data-act="switchTab">
-          <span class="tab-icon">玄</span><span class="tab-label">首页</span><span class="tab-indicator"></span>
+        <button type="button" class="tab-item" data-route="/" data-nav="home">
+          <span class="tab-icon">玄</span>
+          <span class="tab-label">首页</span>
         </button>
-        <button class="tab-item" data-key="divine" data-act="switchTab">
-          <span class="tab-icon">卜</span><span class="tab-label">卜卦</span><span class="tab-indicator"></span>
+        <button type="button" class="tab-item" data-route="/divine" data-nav="divine">
+          <span class="tab-icon">卜</span>
+          <span class="tab-label">卜卦</span>
         </button>
-        <button class="tab-item" data-key="browse" data-act="switchTab">
-          <span class="tab-icon">览</span><span class="tab-label">浏览</span><span class="tab-indicator"></span>
+        <button type="button" class="tab-item" data-route="/browse" data-nav="browse">
+          <span class="tab-icon">览</span>
+          <span class="tab-label">典籍</span>
         </button>
-        <button class="tab-item" data-key="history" data-act="switchTab">
-          <span class="tab-icon">录</span><span class="tab-label">历史</span><span class="tab-indicator"></span>
+        <button type="button" class="tab-item" data-route="/history" data-nav="history">
+          <span class="tab-icon">录</span>
+          <span class="tab-label">记录</span>
         </button>
       </div>
-      <div class="tab-bar-safe-bottom"></div>
     </nav>
   </div>
 
-  <div id="tx-toast" class="tx-toast"></div>
+  <div id="tx-toast" class="tx-toast" role="status" aria-live="polite"></div>
   <div id="tx-modal" class="tx-modal-mask"></div>
 
-  <!-- 转换后的数据 / 引擎模块 -->
-  <script src="js/data.js"></script>
-  <script src="js/annotations.js"></script>
-  <script src="js/engine.js"></script>
-  <script src="js/types.js"></script>
-  <script src="js/intent-dict.js"></script>
-  <script src="js/util.js"></script>
-
-  <!-- 核心框架 -->
-  <script src="js/app.js"></script>
-
-  <!-- 各页面模块（自注册到 TXPages） -->
-  <script src="js/pages/index.js"></script>
-  <script src="js/pages/divine.js"></script>
-  <script src="js/pages/browse.js"></script>
-  <script src="js/pages/detail.js"></script>
-  <script src="js/pages/result.js"></script>
-  <script src="js/pages/history.js"></script>
-  <script src="js/pages/about.js"></script>
-
-  <script>TXApp.start();</script>
+  <script type="module" src="src/main.js"></script>
 </body>
 </html>

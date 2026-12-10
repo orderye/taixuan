@@ -1,0 +1,88 @@
+/* tokens.css — 水墨古铜设计系统变量（宣纸昼韵 / 玄夜深墨双主题） */
+
+:root,
+[data-theme="light"] {
+  /* 品牌主色 */
+  --ink-deep: #1A1A2E;
+  --ink-mid: #2D2D44;
+  --gold: #B89146;
+  --gold-light: #D4B26A;
+  --gold-soft: rgba(184, 145, 70, 0.14);
+  --jade: #3F7A65;
+  --jade-soft: rgba(63, 122, 101, 0.13);
+  --vermilion: #B53B3B;
+  --vermilion-soft: rgba(181, 59, 59, 0.12);
+
+  /* 文本 */
+  --text-primary: #22201E;
+  --text-secondary: #62564A;
+  --text-muted: #938575;
+  --text-inverse: #FAF7F0;
+
+  /* 表面与背景 */
+  --bg-page: #F4EFE6;
+  --bg-surface: #FCF9F2;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #EDE5D8;
+  --bg-hero: #181829;
+  --bg-mask: rgba(20, 20, 34, 0.56);
+
+  /* 边框与分割线 */
+  --border: #DDD3C2;
+  --border-strong: #C9BBA4;
+  --divider: #EAE2D4;
+
+  /* 阴影 */
+  --shadow-sm: 0 2px 8px rgba(48, 35, 20, 0.06);
+  --shadow-md: 0 6px 20px rgba(48, 35, 20, 0.09);
+  --shadow-lg: 0 12px 32px rgba(24, 24, 41, 0.14);
+
+  /* 字体 */
+  --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "PingFang SC", Georgia, serif;
+  --font-kai: "STKaiti", "KaiTi", "Kaiti SC", "FangSong", var(--font-serif);
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* 圆角与间距 */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  --header-height: 60px;
+  --tabbar-height: 62px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --ink-deep: #F3EAD8;
+  --ink-mid: #DFD3BC;
+  --gold: #D3AF68;
+  --gold-light: #E6C783;
+  --gold-soft: rgba(211, 175, 104, 0.16);
+  --jade: #66B095;
+  --jade-soft: rgba(102, 176, 149, 0.16);
+  --vermilion: #E06B6B;
+  --vermilion-soft: rgba(224, 107, 107, 0.16);
+
+  --text-primary: #ECE5D8;
+  --text-secondary: #B2A694;
+  --text-muted: #7F7568;
+  --text-inverse: #141420;
+
+  --bg-page: #11121B;
+  --bg-surface: #191B28;
+  --bg-elevated: #212435;
+  --bg-subtle: #25283B;
+  --bg-hero: #0D0E16;
+  --bg-mask: rgba(6, 7, 12, 0.72);
+
+  --border: #2C3046;
+  --border-strong: #3E4360;
+  --divider: #25283B;
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.48);
+}

@@ -133,7 +133,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，面试表现突出，易获心仪offer';
         advice = '主动出击，展示核心竞争力，把握黄金窗口期';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，求职运势顺利，机遇渐显';
         advice = '保持积极心态，多渠道投递，善用贵人引荐';
       } else if (fortuneLevel === '大咎') {
@@ -149,7 +149,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，晋升在望，功名可期';
         advice = '积极展现领导才能，主动承担重要项目';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，职场运势上升，有提拔机会';
         advice = '保持专业水准，建立良好人际关系，把握表现机会';
       } else if (fortuneLevel === '大咎') {
@@ -165,7 +165,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，创业时机极佳，项目前景光明';
         advice = '大胆推进计划，抓住市场机遇，快速扩张';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，创业运势良好，有贵人相助';
         advice = '稳健发展，注重团队建设，控制风险';
       } else if (fortuneLevel === '大咎') {
@@ -181,7 +181,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，谈判顺利，易达成有利协议';
         advice = '主动提出方案，展现诚意，争取最优条件';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，谈判氛围良好，有合作机会';
         advice = '保持沟通，寻找共同利益，建立长期关系';
       } else if (fortuneLevel === '大咎') {
@@ -197,7 +197,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，投资运势极佳，收益可观';
         advice = '把握机会，合理配置资产，控制仓位';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，理财运势良好，稳健增长';
         advice = '保持理性，分散投资，长期持有优质资产';
       } else if (fortuneLevel === '大咎') {
@@ -213,7 +213,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，购房时机极佳，房产增值潜力大';
         advice = '果断出手，选择优质地段，把握优惠时机';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，房产运势良好，交易顺利';
         advice = '多方比较，注重品质，合理评估价值';
       } else if (fortuneLevel === '大咎') {
@@ -229,7 +229,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，人际关系和谐，贵人运旺';
         advice = '主动沟通，建立信任，善用团队力量';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，人际关系改善，合作机会增多';
         advice = '保持真诚，化解误会，寻求共同目标';
       } else if (fortuneLevel === '大咎') {
@@ -245,7 +245,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，转型时机极佳，新领域前景光明';
         advice = '大胆尝试，发挥优势，快速适应新环境';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，转型运势良好，有贵人指引';
         advice = '做好准备，学习新技能，建立新的人脉';
       } else if (fortuneLevel === '大咎') {
@@ -261,7 +261,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，考试运势极佳，成绩优异';
         advice = '保持状态，发挥优势，把握黄金备考期';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，学习运势良好，进步明显';
         advice = '制定计划，巩固基础，寻求名师指导';
       } else if (fortuneLevel === '大咎') {
@@ -277,7 +277,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，声望提升，社会评价高';
         advice = '把握机会，展现才华，建立良好口碑';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，名誉运势良好，影响力扩大';
         advice = '保持诚信，积极贡献，维护良好形象';
       } else if (fortuneLevel === '大咎') {
@@ -293,7 +293,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，桃花运旺，正缘将至';
         advice = '主动出击，扩大社交圈，把握良缘时机';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，姻缘运势良好，有心仪对象出现';
         advice = '保持真诚，展现魅力，用心经营感情';
       } else if (fortuneLevel === '大咎') {
@@ -309,7 +309,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，感情甜蜜，关系升温';
         advice = '珍惜当下，增进沟通，规划美好未来';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，感情运势良好，默契增强';
         advice = '保持信任，解决分歧，共同成长';
       } else if (fortuneLevel === '大咎') {
@@ -325,7 +325,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，婚姻美满，家庭幸福';
         advice = '珍惜缘分，经营家庭，共创美好未来';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，婚姻运势良好，家庭和谐';
         advice = '保持沟通，互相尊重，共同承担家庭责任';
       } else if (fortuneLevel === '大咎') {
@@ -341,7 +341,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，复合时机成熟，旧情复燃';
         advice = '主动联系，坦诚沟通，珍惜重逢机会';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，复合运势良好，有修复可能';
         advice = '反思过去，解决根本问题，重建信任';
       } else if (fortuneLevel === '大咎') {
@@ -357,7 +357,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，家庭和谐，亲情融洽';
         advice = '珍惜家人，增进互动，营造温馨氛围';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，家庭运势良好，关系改善';
         advice = '主动沟通，化解矛盾，共同维护家庭';
       } else if (fortuneLevel === '大咎') {
@@ -373,7 +373,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，子女运势佳，学业有成';
         advice = '鼓励探索，培养兴趣，给予适当引导';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，子女运势良好，进步明显';
         advice = '耐心陪伴，因材施教，建立良好沟通';
       } else if (fortuneLevel === '大咎') {
@@ -389,7 +389,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，人缘极佳，合作顺利';
         advice = '真诚待人，建立信任，拓展社交圈';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，人际关系良好，合作机会多';
         advice = '保持诚信，寻找共同利益，建立长期关系';
       } else if (fortuneLevel === '大咎') {
@@ -405,7 +405,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，贵人运旺，得力相助';
         advice = '把握机会，虚心请教，善用贵人资源';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，有贵人相助，运势提升';
         advice = '保持真诚，积极表现，建立良好关系';
       } else if (fortuneLevel === '大咎') {
@@ -421,7 +421,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，小人退避，运势安稳';
         advice = '保持警惕，远离是非，专注正事';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，小人影响减弱，运势平稳';
         advice = '保持低调，避免树敌，化解潜在矛盾';
       } else if (fortuneLevel === '大咎') {
@@ -437,7 +437,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，人际矛盾化解，关系修复';
         advice = '主动沟通，坦诚相待，重建信任';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，人际关系改善，误会消除';
         advice = '保持耐心，寻找共同点，逐步修复关系';
       } else if (fortuneLevel === '大咎') {
@@ -453,7 +453,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，疾病康复顺利，健康好转';
         advice = '积极配合治疗，保持乐观心态，注意休息';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，治疗有效，病情稳定';
         advice = '坚持治疗，调整生活习惯，定期复查';
       } else if (fortuneLevel === '大咎') {
@@ -469,7 +469,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，身心状态极佳，精力充沛';
         advice = '保持良好习惯，适度运动，调节压力';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，身心状态改善，压力减轻';
         advice = '坚持健康生活方式，寻求放松方式';
       } else if (fortuneLevel === '大咎') {
@@ -485,7 +485,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，出行顺利，一路平安';
         advice = '做好准备，享受旅程，把握机会';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，出行运势良好，旅途愉快';
         advice = '注意安全，保持联系，灵活应对变化';
       } else if (fortuneLevel === '大咎') {
@@ -501,7 +501,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，居家安全，家宅安宁';
         advice = '保持警惕，维护安全，营造温馨环境';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，居家运势良好，平安顺遂';
         advice = '注意安全细节，维护家庭和谐';
       } else if (fortuneLevel === '大咎') {
@@ -517,7 +517,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，孕产顺利，母子平安';
         advice = '保持乐观，定期产检，注意休息';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，孕期顺利，胎儿健康';
         advice = '注意营养，适度运动，保持良好心态';
       } else if (fortuneLevel === '大咎') {
@@ -533,7 +533,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，平安无事，化险为夷';
         advice = '保持警惕，远离危险，把握安全机会';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，灾祸远离，运势平稳';
         advice = '保持谨慎，做好预防，寻求保护';
       } else if (fortuneLevel === '大咎') {
@@ -549,7 +549,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，精神状态极佳，压力消散';
         advice = '保持乐观，寻求放松，享受当下';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，压力减轻，心态改善';
         advice = '寻求支持，调整心态，保持平衡';
       } else if (fortuneLevel === '大咎') {
@@ -565,7 +565,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，饮食起居规律，健康状况佳';
         advice = '保持良好习惯，注重营养，适度运动';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，生活习惯改善，健康好转';
         advice = '坚持规律作息，调整饮食结构';
       } else if (fortuneLevel === '大咎') {
@@ -581,7 +581,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，健康长寿，晚年幸福';
         advice = '保持健康生活方式，享受生活，关爱家人';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，健康运势良好，延年益寿';
         advice = '坚持锻炼，合理饮食，保持乐观心态';
       } else if (fortuneLevel === '大咎') {
@@ -597,7 +597,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，宠物植物健康，缘分深厚';
         advice = '细心照料，建立情感纽带，享受陪伴';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，宠物植物运势良好，健康成长';
         advice = '坚持照料，注意健康，建立良好习惯';
       } else if (fortuneLevel === '大咎') {
@@ -613,7 +613,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，抉择明智，结果圆满';
         advice = '相信直觉，果断决策，把握机会';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，抉择运势良好，利弊分明';
         advice = '理性分析，权衡利弊，谨慎决策';
       } else if (fortuneLevel === '大咎') {
@@ -629,7 +629,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，流年运势极佳，万事顺遂';
         advice = '把握机会，积极行动，乘势而上';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，运势平稳，有发展机遇';
         advice = '保持积极，抓住机会，稳步前进';
       } else if (fortuneLevel === '大咎') {
@@ -645,7 +645,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，失物易寻，顺利找回';
         advice = '仔细寻找，把握线索，及时行动';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，寻物运势良好，有望找回';
         advice = '耐心寻找，寻求帮助，把握机会';
       } else if (fortuneLevel === '大咎') {
@@ -661,7 +661,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，诉讼顺利，胜诉在望';
         advice = '准备充分，寻求专业帮助，把握机会';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，诉讼运势良好，有望达成和解';
         advice = '保持理性，寻求调解，把握机会';
       } else if (fortuneLevel === '大咎') {
@@ -677,7 +677,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，搬迁顺利，新居环境佳';
         advice = '果断行动，享受新环境，把握机会';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，搬迁运势良好，适应顺利';
         advice = '做好准备，积极适应，建立新关系';
       } else if (fortuneLevel === '大咎') {
@@ -693,7 +693,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，天时有利，气象宜人';
         advice = '把握时机，享受自然，做好准备';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，气象良好，出行顺利';
         advice = '注意天气变化，做好准备，灵活应对';
       } else if (fortuneLevel === '大咎') {
@@ -709,7 +709,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，寻人顺利，访友愉快';
         advice = '主动联系，把握机会，享受相聚';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，寻人运势良好，有望重逢';
         advice = '保持联系，把握机会，珍惜时光';
       } else if (fortuneLevel === '大咎') {
@@ -725,7 +725,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，时机极佳，行动成功';
         advice = '果断行动，把握机会，乘势而上';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，时机有利，可顺势而为';
         advice = '做好准备，把握机会，积极行动';
       } else if (fortuneLevel === '大咎') {
@@ -741,7 +741,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，复盘顺利，洞察深刻';
         advice = '深入分析，总结经验，把握规律';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，复盘运势良好，收获颇丰';
         advice = '客观分析，总结经验，指导未来';
       } else if (fortuneLevel === '大咎') {
@@ -757,7 +757,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，破局成功，柳暗花明';
         advice = '把握机会，突破困境，创造新机';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，破局运势良好，转机渐显';
         advice = '保持信心，寻找机会，积极行动';
       } else if (fortuneLevel === '大咎') {
@@ -774,7 +774,7 @@ function getTypeInterpretation(typeId, fortuneLevel) {
       if (fortuneLevel === '大休') {
         jiText = '大吉之象，万事顺遂，宜速行不可迟疑';
         advice = '把握机会，果断行动，乘势而上';
-      } else if (fortuneLevel.indexOf('休') >= 0) {
+      } else if (fortuneLevel.endsWith('休')) {
         jiText = '吉象显现，时机有利，可顺势而为';
         advice = '保持积极，抓住机会，稳步前进';
       } else if (fortuneLevel === '大咎') {
@@ -795,11 +795,11 @@ function getTypeInterpretation(typeId, fortuneLevel) {
   };
 }
 
-window.TaixuanTypes = {
-  CATEGORIES: CATEGORIES,
-  COMPOSITE_PRESETS: COMPOSITE_PRESETS,
-  TYPE_MAP: TYPE_MAP,
-  getTypeById: getTypeById,
-  getCompositeName: getCompositeName,
-  getTypeInterpretation: getTypeInterpretation
+export {
+  CATEGORIES,
+  COMPOSITE_PRESETS,
+  TYPE_MAP,
+  getTypeById,
+  getCompositeName,
+  getTypeInterpretation
 };
