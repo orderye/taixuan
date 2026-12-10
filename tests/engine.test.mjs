@@ -18,6 +18,7 @@ import {
 } from '../src/core/engine.js';
 import { solar2lunar, formatLunar, esc } from '../src/core/lunar.js';
 import { matchTypes } from '../src/core/intent.js';
+import { performQuickDivine } from '../src/core/quick-divine.js';
 import { TAIXUAN_DATA, getShouData, getZanData } from '../src/data/shou-data.js';
 import { getAnnotations } from '../src/data/annotations.js';
 import { CATEGORIES, getTypeInterpretation } from '../src/data/types.js';
@@ -131,4 +132,18 @@ test('意图词典匹配准确返回类型与命中词', () => {
   assert.ok(hits.length > 0);
   assert.equal(hits[0].id, 1);
   assert.ok(hits[0].hits.includes('offer') || hits[0].hits.includes('跳槽'));
+});
+
+test('快速占测免填免选一键生成完整卦象记录', () => {
+  const recCoins = performQuickDivine('coins');
+  assert.equal(recCoins.mode, 'quick');
+  assert.equal(recCoins.modeText, '快速占测');
+  assert.ok(recCoins.shouIndex >= 1 && recCoins.shouIndex <= 81);
+  assert.ok(recCoins.zanPosition >= 1 && recCoins.zanPosition <= 9);
+  assert.equal(recCoins.rounds.length, 6);
+  assert.ok(recCoins.shouCi && recCoins.zanCi);
+
+  const recSticks = performQuickDivine('sticks');
+  assert.equal(recSticks.method, 'sticks');
+  assert.equal(recSticks.rounds.length, 6);
 });

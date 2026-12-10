@@ -11,6 +11,7 @@ import {
   renderShouSvg,
 } from '../core/engine.js';
 import { formatTime, generateId, esc } from '../core/lunar.js';
+import { performQuickDivine } from '../core/quick-divine.js';
 import { matchTypes } from '../core/intent.js';
 import { store } from '../core/store.js';
 import { getShouCi, getZanCi, getZanCe } from '../data/shou-data.js';
@@ -24,7 +25,7 @@ import {
 
 export function renderDivinePage(el, { router }) {
   const S = {
-    mode: 'single',          // single | composite | conversation
+    mode: 'quick',           // quick | single | composite | conversation
     activeCategory: 'career',
     selectedTypeIds: [],
     compositeName: '',
@@ -52,12 +53,14 @@ export function renderDivinePage(el, { router }) {
   };
 
   const canStart = () => {
+    if (S.mode === 'quick') return true;
     if (S.mode === 'conversation') return S.conversationText.trim().length > 0;
     if (S.mode === 'single') return S.selectedTypeIds.length === 1 || S.question.trim().length > 0;
     return S.selectedTypeIds.length === 2;
   };
 
   const startHint = () => {
+    if (S.mode === 'quick') return '';
     if (S.mode === 'conversation') return '请描述您想占问的困惑（支持自然语言）';
     if (S.mode === 'single') return '请选择 1 个预测类型，或直接输入所问之事';
     return '请选择 2 个预测类型，或选用下方复合场景';
@@ -73,6 +76,10 @@ export function renderDivinePage(el, { router }) {
         <section class="card">
           <div class="section-title">占测模式</div>
           <div class="mode-toggle">
+            <button type="button" class="mode-btn ${S.mode === 'quick' ? 'active' : ''}" data-mode="quick">
+              <span class="mode-title">快速占测</span>
+              <span class="mode-desc">一键直出结果</span>
+            </button>
             <button type="button" class="mode-btn ${S.mode === 'single' ? 'active' : ''}" data-mode="single">
               <span class="mode-title">单项占测</span>
               <span class="mode-desc">专注一事一问</span>
@@ -88,7 +95,18 @@ export function renderDivinePage(el, { router }) {
           </div>
         </section>
 
-        ${S.mode === 'conversation' ? `
+        ${S.mode === 'quick' ? `
+          <section class="card quick-mode-card">
+            <div class="quick-seal">速</div>
+            <div class="quick-title">随心一占 · 瞬息得卦</div>
+            <div class="quick-desc">无需填写所问，无需选择类型，跳过动画，点一下直接出完整太玄卦象与五家全注</div>
+            <div class="quick-method-row">
+              <button type="button" class="seg-btn ${S.method === 'coins' ? 'active' : ''}" data-method="coins">铜钱法</button>
+              <button type="button" class="seg-btn ${S.method === 'sticks' ? 'active' : ''}" data-method="sticks">揲蓍法</button>
+            </div>
+            <button type="button" class="btn-primary quick-go-btn" id="btn-quick-go">⚡ 立即出卦</button>
+          </section>
+        ` : S.mode === 'conversation' ? `
           <section class="card">
             <div class="section-title">陈述所问</div>
             <textarea class="conv-input" id="conv-input" maxlength="120" placeholder="说出你心中的困惑，例如：最近收到两份工作 offer，不知是否该跳槽去新城市发展……">${esc(S.conversationText)}</textarea>
@@ -151,6 +169,7 @@ export function renderDivinePage(el, { router }) {
           </section>
         `}
 
+        ${S.mode !== 'quick' ? `
         <section class="card">
           <div class="section-title">起卦配置</div>
           <div class="config-row">
@@ -180,6 +199,7 @@ export function renderDivinePage(el, { router }) {
           <button type="button" class="btn-primary" id="start-btn" ${ok ? '' : 'disabled'}>开始起卦</button>
           <div class="start-hint" id="start-hint">${ok ? '' : esc(startHint())}</div>
         </div>
+        ` : ''}
       </div>
     `;
   };
@@ -457,6 +477,12 @@ export function renderDivinePage(el, { router }) {
     if (paceBtn) {
       S.pace = paceBtn.dataset.pace;
       renderInitView();
+      return;
+    }
+
+    if (e.target.closest('#btn-quick-go')) {
+      const record = performQuickDivine(S.method);
+      router.navigate(`/result/${encodeURIComponent(record.id)}`);
       return;
     }
 

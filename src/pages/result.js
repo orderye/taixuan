@@ -6,6 +6,7 @@ import { esc } from '../core/lunar.js';
 import { getShouData } from '../data/shou-data.js';
 import { getAnnotations } from '../data/annotations.js';
 import { store } from '../core/store.js';
+import { performQuickDivine } from '../core/quick-divine.js';
 import { mountAnnotationsViewer, showToast, copyToClipboard } from '../core/ui.js';
 
 const FOUR_FACTOR_NOTES = {
@@ -53,7 +54,7 @@ export function renderResultPage(el, { params, router }) {
   const annotations = getAnnotations(result.shouIndex);
   const selectedTypeNames = result.selectedTypeNames || [];
   const typeInterpretations = result.typeInterpretations || [];
-  const modeText = result.modeText || (result.mode === 'composite' ? '复合占测' : '单项占测');
+  const modeText = result.modeText || (result.mode === 'quick' ? '快速占测' : (result.mode === 'composite' ? '复合占测' : '单项占测'));
 
   el.innerHTML = `
     <section class="hero-banner-card">
@@ -195,7 +196,8 @@ export function renderResultPage(el, { params, router }) {
     </div>
 
     <div class="result-actions">
-      <button type="button" class="btn-primary" id="btn-again">再占一卦</button>
+      <button type="button" class="btn-primary" id="btn-quick-again">⚡ 再速占一卦</button>
+      <button type="button" class="btn-outline" id="btn-again">自定义起卦</button>
       <button type="button" class="btn-outline" id="btn-copy">复制卦辞全文</button>
       <button type="button" class="btn-outline" id="btn-detail">研读此首全经</button>
     </div>
@@ -226,6 +228,10 @@ export function renderResultPage(el, { params, router }) {
     showToast(ok ? '已复制卦辞全文到剪贴板' : '复制失败，请手动选择');
   });
 
+  el.querySelector('#btn-quick-again').addEventListener('click', () => {
+    const nextRec = performQuickDivine(result.method === 'sticks' ? 'sticks' : 'coins');
+    router.navigate(`/result/${encodeURIComponent(nextRec.id)}`);
+  });
   el.querySelector('#btn-again').addEventListener('click', () => router.navigate('/divine'));
   el.querySelector('#btn-detail').addEventListener('click', () => {
     router.navigate(`/shou/${result.shouIndex}?zan=${result.zanPosition}`);

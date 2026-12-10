@@ -2,6 +2,7 @@
  * 首页 — 典籍 Hero、今日太玄值首（冬至首气推算）、功能入口与最近占筮
  */
 import { getTodayShou, getCurrentBiaoByHour, renderShouSvg } from '../core/engine.js';
+import { performQuickDivine } from '../core/quick-divine.js';
 import { formatLunar, esc } from '../core/lunar.js';
 import { getShouData } from '../data/shou-data.js';
 import { store } from '../core/store.js';
@@ -29,7 +30,8 @@ export function renderHomePage(el, { router }) {
             <span>${esc(currentBiao.desc)}</span>
           </div>
           <div class="hero-cta-row">
-            <button type="button" class="btn-primary" data-go="/divine">起卦占筮</button>
+            <button type="button" class="btn-primary" id="btn-home-quick">⚡ 快速一占</button>
+            <button type="button" class="hero-cta-secondary" data-go="/divine">起卦占筮</button>
             <button type="button" class="hero-cta-secondary" data-go="/browse">浏览八十一首</button>
           </div>
         </div>
@@ -52,11 +54,18 @@ export function renderHomePage(el, { router }) {
     </section>
 
     <section class="entry-grid">
+      <div class="entry-card entry-card-highlight" id="card-home-quick">
+        <div class="entry-seal">速</div>
+        <div>
+          <div class="entry-title">快速一占</div>
+          <div class="entry-desc">免选免填 · 点一下直出结果</div>
+        </div>
+      </div>
       <div class="entry-card" data-go="/divine">
         <div class="entry-seal">卜</div>
         <div>
           <div class="entry-title">起卦占筮</div>
-          <div class="entry-desc">揲蓍法 · 硬币法 · 手动/自动</div>
+          <div class="entry-desc">揲蓍法 · 硬币法 · 仪式起卦</div>
         </div>
       </div>
       <div class="entry-card" data-go="/browse">
@@ -71,13 +80,6 @@ export function renderHomePage(el, { router }) {
         <div>
           <div class="entry-title">占筮记录</div>
           <div class="entry-desc">复盘笔记 · 备份导出</div>
-        </div>
-      </div>
-      <div class="entry-card" data-go="/about">
-        <div class="entry-seal">源</div>
-        <div>
-          <div class="entry-title">关于太玄</div>
-          <div class="entry-desc">源流象数 · 五家全注</div>
         </div>
       </div>
     </section>
@@ -125,6 +127,11 @@ export function renderHomePage(el, { router }) {
   `;
 
   el.addEventListener('click', (e) => {
+    if (e.target.closest('#btn-home-quick') || e.target.closest('#card-home-quick')) {
+      const record = performQuickDivine('coins');
+      router.navigate(`/result/${encodeURIComponent(record.id)}`);
+      return;
+    }
     const goEl = e.target.closest('[data-go]');
     if (goEl) {
       router.navigate(goEl.dataset.go);
