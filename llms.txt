@@ -4,98 +4,98 @@
 
 ## 典籍研读
 
-- [太玄经首页](https://orderye.github.io/taixuan/): 今日值首、首气推算与功能入口
-- [典籍总览](https://orderye.github.io/taixuan/browse/): 三玄九州八十一首索引，每首含首辞、九赞、测辞与五家全注
-- [长卷注释版](https://orderye.github.io/taixuan/annotations.html): 八十一首整卷并览的独立长页，含全部五家注
+- [太玄经首页](https://tx.ayok.owo.name/): 今日值首、首气推算与功能入口
+- [典籍总览](https://tx.ayok.owo.name/browse/): 三玄九州八十一首索引，每首含首辞、九赞、测辞与五家全注
+- [长卷注释版](https://tx.ayok.owo.name/annotations.html): 八十一首整卷并览的独立长页，含全部五家注
 
 ## 八十一首
 
-- [第1首·中](https://orderye.github.io/taixuan/shou/1/): 阳气潜萌于黄宫，信无不在乎中。
-- [第2首·周](https://orderye.github.io/taixuan/shou/2/): 阳气周神而反乎始，物继其汇。
-- [第3首·礥](https://orderye.github.io/taixuan/shou/3/): 阳气微动，动而礥礥，物生而难。
-- [第4首·闲](https://orderye.github.io/taixuan/shou/4/): 阳气闲于阴，礥然物咸见闲。
-- [第5首·少](https://orderye.github.io/taixuan/shou/5/): 阳气澹然施于渊物谦然能自韯。
-- [第6首·戾](https://orderye.github.io/taixuan/shou/6/): 阳气孚微，物各乖离，而触其类。
-- [第7首·上](https://orderye.github.io/taixuan/shou/7/): 阳气育物于下，咸射地而登乎上。
-- [第8首·干](https://orderye.github.io/taixuan/shou/8/): 如人钻乎坚, 铪然有穿.
-- [第9首·狩](https://orderye.github.io/taixuan/shou/9/): 阳气强内而弱外, 物咸扶而进乎大.
-- [第10首·羨](https://orderye.github.io/taixuan/shou/10/): 阳气赞幽，推包羨爽，未得正行。
-- [第11首·差](https://orderye.github.io/taixuan/shou/11/): 阳气蠢辟于东，帝由群雍，物差其容。
-- [第12首·童](https://orderye.github.io/taixuan/shou/12/): 阳气始窥，物僮然咸未有知。
-- [第13首·增](https://orderye.github.io/taixuan/shou/13/): 阳气蕃息，物则增益，日宣而殖。
-- [第14首·锐](https://orderye.github.io/taixuan/shou/14/): 阳气岑以锐，物之生也咸专一而不二。
-- [第15首·达](https://orderye.github.io/taixuan/shou/15/): 阳气枝枝条出，物莫不达。
-- [第16首·交](https://orderye.github.io/taixuan/shou/16/): 阳交于阴，阴交于阳物登明堂，矞矞皇皇。
-- [第17首·耎](https://orderye.github.io/taixuan/shou/17/): 阳气能刚能柔，能作能休，见难而缩。
-- [第18首·徯](https://orderye.github.io/taixuan/shou/18/): 阳气有徯，可以进而进，物咸得其愿。
-- [第19首·从](https://orderye.github.io/taixuan/shou/19/): 阳跃于渊、于泽、于田、于岳，物企其足。
-- [第20首·进](https://orderye.github.io/taixuan/shou/20/): 阳引而进，物出溱溱，开明而前。
-- [第21首·释](https://orderye.github.io/taixuan/shou/21/): 阳气和震，圜煦释物，咸税其枯，而解其甲。
-- [第22首·格](https://orderye.github.io/taixuan/shou/22/): 阳乞内壮，能格乎群阴，攘而却之。
-- [第23首·夷](https://orderye.github.io/taixuan/shou/23/): 阳气伤,鬄阴无救瘣, 物则平易。
-- [第24首·乐](https://orderye.github.io/taixuan/shou/24/): 阳气出奥，舒叠得以和淖，物咸喜乐。
-- [第25首·争](https://orderye.github.io/taixuan/shou/25/): 阴气泛施，不偏不颇，物舆争讼，各遵其仪。
-- [第26首·务](https://orderye.github.io/taixuan/shou/26/): 阴气勉务，物咸若其心而摠其事。
-- [第27首·事](https://orderye.github.io/taixuan/shou/27/): 阳气大勖昭职，物则信信各致其力。
-- [第28首·更](https://orderye.github.io/taixuan/shou/28/): 阳气既飞，变势易形，物改其灵。
-- [第29首·断](https://orderye.github.io/taixuan/shou/29/): 阳气强内而刚外,动能有决断。
-- [第30首·毅](https://orderye.github.io/taixuan/shou/30/): 阳气方良，毅然敢行，物信其志。
-- [第31首·装](https://orderye.github.io/taixuan/shou/31/): 阳气虽大用事，微阴据下，装而欲去。
-- [第32首·众](https://orderye.github.io/taixuan/shou/32/): 阳气信高怀齐，万物宜明，嫭大众多。
-- [第33首·密](https://orderye.github.io/taixuan/shou/33/): 阳乞亲天，万物丸兰，咸密无间。
-- [第34首·亲](https://orderye.github.io/taixuan/shou/34/): 阳方仁爱，全真敦笃，物咸亲睦。
-- [第35首·敛](https://orderye.github.io/taixuan/shou/35/): 阳气大满于外，微阴小敛于内。
-- [第36首·强](https://orderye.github.io/taixuan/shou/36/): 阳气纯刚干干，万物莫不强梁。
-- [第37首·睟](https://orderye.github.io/taixuan/shou/37/): 阳气袀睟清明，物咸重光，保厥昭阳。
-- [第38首·盛](https://orderye.github.io/taixuan/shou/38/): 阳气隆盛充塞，物窴然尽满厥意。
-- [第39首·居](https://orderye.github.io/taixuan/shou/39/): 阳方踞肤赫赫，为物城郭，万物咸度。
-- [第40首·法](https://orderye.github.io/taixuan/shou/40/): 阳气高悬厥法，物仰其墨，莫不被则。
-- [第41首·应](https://orderye.github.io/taixuan/shou/41/): 阳气极于上，阴信萌乎下上下相应。
-- [第42首·迎](https://orderye.github.io/taixuan/shou/42/): 阴气诚形乎下，物咸溯而迎之。
-- [第43首·遇](https://orderye.github.io/taixuan/shou/43/): 阴气始来，阳气始往，往来相逢。
-- [第44首·灶](https://orderye.github.io/taixuan/shou/44/): 阴虽沃而洒之，阳犹热而和之。
-- [第45首·大](https://orderye.github.io/taixuan/shou/45/): 阴虚在内，阳蓬其外，物与盘盖。
-- [第46首·廓](https://orderye.github.io/taixuan/shou/46/): 阴气瘱而怠之，阳犹恢而廓之。
-- [第47首·文](https://orderye.github.io/taixuan/shou/47/): 阴敛其质，阳散其文，文质班班，万物粲然。
-- [第48首·礼](https://orderye.github.io/taixuan/shou/48/): 阴在下而阳在上,上下正体,物与有礼。
-- [第49首·逃](https://orderye.github.io/taixuan/shou/49/): 阴乞章强，阳气潜退，万物将亡。
-- [第50首·唐](https://orderye.github.io/taixuan/shou/50/): 阴气兹来，阳气兹往，物且荡荡。
-- [第51首·常](https://orderye.github.io/taixuan/shou/51/): 阴以知臣，阳以知辟，君臣之道，万世不易。
-- [第52首·度](https://orderye.github.io/taixuan/shou/52/): 阴气日躁，阳气日舍，躁躁舍舍各得其度。
-- [第53首·永](https://orderye.github.io/taixuan/shou/53/): 阴以武取，阳以文与，道可长久。
-- [第54首·昆](https://orderye.github.io/taixuan/shou/54/): 阴将离之，阳尚昆之，昆道尚同。
-- [第55首·减](https://orderye.github.io/taixuan/shou/55/): 阴气息，阳气消，阴盛阳衰，万物以微。
-- [第56首·唫](https://orderye.github.io/taixuan/shou/56/): 阴不之化，阳不之施，万物各唫。唫遇祸，唫遇祸，
-- [第57首·守](https://orderye.github.io/taixuan/shou/57/): 阴守户，阳守门，物莫相干
-- [第58首·翕](https://orderye.github.io/taixuan/shou/58/): 阴来逆变，阳往顺化，物退降集。
-- [第59首·聚](https://orderye.github.io/taixuan/shou/59/): 阴气收聚，阳不禁御，粅相崇聚。
-- [第60首·积](https://orderye.github.io/taixuan/shou/60/): 阴将大闭，阳尚小开，山川薮泽，万物攸归
-- [第61首·饰](https://orderye.github.io/taixuan/shou/61/): 阴白阳黑，分行厥职，出入有饰。
-- [第62首·疑](https://orderye.github.io/taixuan/shou/62/): 阴阳相硙，物咸雕离，若是若非
-- [第63首·视](https://orderye.github.io/taixuan/shou/63/): 阴成魄，阳成妣，物之形貌咸可视。
-- [第64首·沈](https://orderye.github.io/taixuan/shou/64/): 阴怀于阳，阳怀于阴，志在玄宫。
-- [第65首·内](https://orderye.github.io/taixuan/shou/65/): 阴去其内而在乎外，阳去其外而在乎内，万物之既。
-- [第66首·去](https://orderye.github.io/taixuan/shou/66/): 阳去其阴，阴去其阳，物咸倜倡。
-- [第67首·晦](https://orderye.github.io/taixuan/shou/67/): 阴登于阳，阳降于阴，物咸丧明。
-- [第68首·瞢](https://orderye.github.io/taixuan/shou/68/): 阴征南，阳征北，物失明贞，莫不瞢瞢。
-- [第69首·穷](https://orderye.github.io/taixuan/shou/69/): 阴气塞宇，阳亡其所，万物穷遽穷。
-- [第70首·割](https://orderye.github.io/taixuan/shou/70/): 阴气割物，阳形县杀，七日几绝。
-- [第71首·止](https://orderye.github.io/taixuan/shou/71/): 阴大止物于上，阳亦止物于下，下上俱止。
-- [第72首·坚](https://orderye.github.io/taixuan/shou/72/): 阴形胼冒，阳丧其绪，物竞坚强。
-- [第73首·成](https://orderye.github.io/taixuan/shou/73/): 阴气方清，阳藏于灵，物济成形。
-- [第74首·致](https://orderye.github.io/taixuan/shou/74/): 阴阳交跌，相阖成一，其祸泣万物。
-- [第75首·失](https://orderye.github.io/taixuan/shou/75/): 阴大作贼,阳不能得,物陷不测。
-- [第76首·剧](https://orderye.github.io/taixuan/shou/76/): 阴穷大泣于阳，无介，离之剧。
-- [第77首·驯](https://orderye.github.io/taixuan/shou/77/): 阴气大顺，浑沌无端，莫见其根。
-- [第78首·将](https://orderye.github.io/taixuan/shou/78/): 阴气济物乎上，阳信将复始乎下。
-- [第79首·难](https://orderye.github.io/taixuan/shou/79/): 阴气方难，水凝地阱，阳弱于渊。
-- [第80首·勤](https://orderye.github.io/taixuan/shou/80/): 太阴冻冱戁创于外，微阳邸冥膐力于内。
-- [第81首·养](https://orderye.github.io/taixuan/shou/81/): 阴弸于野，阳蓲万物，赤之于下。
+- [第1首·中](https://tx.ayok.owo.name/shou/1/): 阳气潜萌于黄宫，信无不在乎中。
+- [第2首·周](https://tx.ayok.owo.name/shou/2/): 阳气周神而反乎始，物继其汇。
+- [第3首·礥](https://tx.ayok.owo.name/shou/3/): 阳气微动，动而礥礥，物生而难。
+- [第4首·闲](https://tx.ayok.owo.name/shou/4/): 阳气闲于阴，礥然物咸见闲。
+- [第5首·少](https://tx.ayok.owo.name/shou/5/): 阳气澹然施于渊物谦然能自韯。
+- [第6首·戾](https://tx.ayok.owo.name/shou/6/): 阳气孚微，物各乖离，而触其类。
+- [第7首·上](https://tx.ayok.owo.name/shou/7/): 阳气育物于下，咸射地而登乎上。
+- [第8首·干](https://tx.ayok.owo.name/shou/8/): 如人钻乎坚, 铪然有穿.
+- [第9首·狩](https://tx.ayok.owo.name/shou/9/): 阳气强内而弱外, 物咸扶而进乎大.
+- [第10首·羨](https://tx.ayok.owo.name/shou/10/): 阳气赞幽，推包羨爽，未得正行。
+- [第11首·差](https://tx.ayok.owo.name/shou/11/): 阳气蠢辟于东，帝由群雍，物差其容。
+- [第12首·童](https://tx.ayok.owo.name/shou/12/): 阳气始窥，物僮然咸未有知。
+- [第13首·增](https://tx.ayok.owo.name/shou/13/): 阳气蕃息，物则增益，日宣而殖。
+- [第14首·锐](https://tx.ayok.owo.name/shou/14/): 阳气岑以锐，物之生也咸专一而不二。
+- [第15首·达](https://tx.ayok.owo.name/shou/15/): 阳气枝枝条出，物莫不达。
+- [第16首·交](https://tx.ayok.owo.name/shou/16/): 阳交于阴，阴交于阳物登明堂，矞矞皇皇。
+- [第17首·耎](https://tx.ayok.owo.name/shou/17/): 阳气能刚能柔，能作能休，见难而缩。
+- [第18首·徯](https://tx.ayok.owo.name/shou/18/): 阳气有徯，可以进而进，物咸得其愿。
+- [第19首·从](https://tx.ayok.owo.name/shou/19/): 阳跃于渊、于泽、于田、于岳，物企其足。
+- [第20首·进](https://tx.ayok.owo.name/shou/20/): 阳引而进，物出溱溱，开明而前。
+- [第21首·释](https://tx.ayok.owo.name/shou/21/): 阳气和震，圜煦释物，咸税其枯，而解其甲。
+- [第22首·格](https://tx.ayok.owo.name/shou/22/): 阳乞内壮，能格乎群阴，攘而却之。
+- [第23首·夷](https://tx.ayok.owo.name/shou/23/): 阳气伤,鬄阴无救瘣, 物则平易。
+- [第24首·乐](https://tx.ayok.owo.name/shou/24/): 阳气出奥，舒叠得以和淖，物咸喜乐。
+- [第25首·争](https://tx.ayok.owo.name/shou/25/): 阴气泛施，不偏不颇，物舆争讼，各遵其仪。
+- [第26首·务](https://tx.ayok.owo.name/shou/26/): 阴气勉务，物咸若其心而摠其事。
+- [第27首·事](https://tx.ayok.owo.name/shou/27/): 阳气大勖昭职，物则信信各致其力。
+- [第28首·更](https://tx.ayok.owo.name/shou/28/): 阳气既飞，变势易形，物改其灵。
+- [第29首·断](https://tx.ayok.owo.name/shou/29/): 阳气强内而刚外,动能有决断。
+- [第30首·毅](https://tx.ayok.owo.name/shou/30/): 阳气方良，毅然敢行，物信其志。
+- [第31首·装](https://tx.ayok.owo.name/shou/31/): 阳气虽大用事，微阴据下，装而欲去。
+- [第32首·众](https://tx.ayok.owo.name/shou/32/): 阳气信高怀齐，万物宜明，嫭大众多。
+- [第33首·密](https://tx.ayok.owo.name/shou/33/): 阳乞亲天，万物丸兰，咸密无间。
+- [第34首·亲](https://tx.ayok.owo.name/shou/34/): 阳方仁爱，全真敦笃，物咸亲睦。
+- [第35首·敛](https://tx.ayok.owo.name/shou/35/): 阳气大满于外，微阴小敛于内。
+- [第36首·强](https://tx.ayok.owo.name/shou/36/): 阳气纯刚干干，万物莫不强梁。
+- [第37首·睟](https://tx.ayok.owo.name/shou/37/): 阳气袀睟清明，物咸重光，保厥昭阳。
+- [第38首·盛](https://tx.ayok.owo.name/shou/38/): 阳气隆盛充塞，物窴然尽满厥意。
+- [第39首·居](https://tx.ayok.owo.name/shou/39/): 阳方踞肤赫赫，为物城郭，万物咸度。
+- [第40首·法](https://tx.ayok.owo.name/shou/40/): 阳气高悬厥法，物仰其墨，莫不被则。
+- [第41首·应](https://tx.ayok.owo.name/shou/41/): 阳气极于上，阴信萌乎下上下相应。
+- [第42首·迎](https://tx.ayok.owo.name/shou/42/): 阴气诚形乎下，物咸溯而迎之。
+- [第43首·遇](https://tx.ayok.owo.name/shou/43/): 阴气始来，阳气始往，往来相逢。
+- [第44首·灶](https://tx.ayok.owo.name/shou/44/): 阴虽沃而洒之，阳犹热而和之。
+- [第45首·大](https://tx.ayok.owo.name/shou/45/): 阴虚在内，阳蓬其外，物与盘盖。
+- [第46首·廓](https://tx.ayok.owo.name/shou/46/): 阴气瘱而怠之，阳犹恢而廓之。
+- [第47首·文](https://tx.ayok.owo.name/shou/47/): 阴敛其质，阳散其文，文质班班，万物粲然。
+- [第48首·礼](https://tx.ayok.owo.name/shou/48/): 阴在下而阳在上,上下正体,物与有礼。
+- [第49首·逃](https://tx.ayok.owo.name/shou/49/): 阴乞章强，阳气潜退，万物将亡。
+- [第50首·唐](https://tx.ayok.owo.name/shou/50/): 阴气兹来，阳气兹往，物且荡荡。
+- [第51首·常](https://tx.ayok.owo.name/shou/51/): 阴以知臣，阳以知辟，君臣之道，万世不易。
+- [第52首·度](https://tx.ayok.owo.name/shou/52/): 阴气日躁，阳气日舍，躁躁舍舍各得其度。
+- [第53首·永](https://tx.ayok.owo.name/shou/53/): 阴以武取，阳以文与，道可长久。
+- [第54首·昆](https://tx.ayok.owo.name/shou/54/): 阴将离之，阳尚昆之，昆道尚同。
+- [第55首·减](https://tx.ayok.owo.name/shou/55/): 阴气息，阳气消，阴盛阳衰，万物以微。
+- [第56首·唫](https://tx.ayok.owo.name/shou/56/): 阴不之化，阳不之施，万物各唫。唫遇祸，唫遇祸，
+- [第57首·守](https://tx.ayok.owo.name/shou/57/): 阴守户，阳守门，物莫相干
+- [第58首·翕](https://tx.ayok.owo.name/shou/58/): 阴来逆变，阳往顺化，物退降集。
+- [第59首·聚](https://tx.ayok.owo.name/shou/59/): 阴气收聚，阳不禁御，粅相崇聚。
+- [第60首·积](https://tx.ayok.owo.name/shou/60/): 阴将大闭，阳尚小开，山川薮泽，万物攸归
+- [第61首·饰](https://tx.ayok.owo.name/shou/61/): 阴白阳黑，分行厥职，出入有饰。
+- [第62首·疑](https://tx.ayok.owo.name/shou/62/): 阴阳相硙，物咸雕离，若是若非
+- [第63首·视](https://tx.ayok.owo.name/shou/63/): 阴成魄，阳成妣，物之形貌咸可视。
+- [第64首·沈](https://tx.ayok.owo.name/shou/64/): 阴怀于阳，阳怀于阴，志在玄宫。
+- [第65首·内](https://tx.ayok.owo.name/shou/65/): 阴去其内而在乎外，阳去其外而在乎内，万物之既。
+- [第66首·去](https://tx.ayok.owo.name/shou/66/): 阳去其阴，阴去其阳，物咸倜倡。
+- [第67首·晦](https://tx.ayok.owo.name/shou/67/): 阴登于阳，阳降于阴，物咸丧明。
+- [第68首·瞢](https://tx.ayok.owo.name/shou/68/): 阴征南，阳征北，物失明贞，莫不瞢瞢。
+- [第69首·穷](https://tx.ayok.owo.name/shou/69/): 阴气塞宇，阳亡其所，万物穷遽穷。
+- [第70首·割](https://tx.ayok.owo.name/shou/70/): 阴气割物，阳形县杀，七日几绝。
+- [第71首·止](https://tx.ayok.owo.name/shou/71/): 阴大止物于上，阳亦止物于下，下上俱止。
+- [第72首·坚](https://tx.ayok.owo.name/shou/72/): 阴形胼冒，阳丧其绪，物竞坚强。
+- [第73首·成](https://tx.ayok.owo.name/shou/73/): 阴气方清，阳藏于灵，物济成形。
+- [第74首·致](https://tx.ayok.owo.name/shou/74/): 阴阳交跌，相阖成一，其祸泣万物。
+- [第75首·失](https://tx.ayok.owo.name/shou/75/): 阴大作贼,阳不能得,物陷不测。
+- [第76首·剧](https://tx.ayok.owo.name/shou/76/): 阴穷大泣于阳，无介，离之剧。
+- [第77首·驯](https://tx.ayok.owo.name/shou/77/): 阴气大顺，浑沌无端，莫见其根。
+- [第78首·将](https://tx.ayok.owo.name/shou/78/): 阴气济物乎上，阳信将复始乎下。
+- [第79首·难](https://tx.ayok.owo.name/shou/79/): 阴气方难，水凝地阱，阳弱于渊。
+- [第80首·勤](https://tx.ayok.owo.name/shou/80/): 太阴冻冱戁创于外，微阳邸冥膐力于内。
+- [第81首·养](https://tx.ayok.owo.name/shou/81/): 阴弸于野，阳蓲万物，赤之于下。
 
 ## 起卦方法
 
-- [起卦占筮说明](https://orderye.github.io/taixuan/divine/): 揲蓍法三十三策的完整步骤、铜钱法六掷定画规则、三表从违判定
-- [关于太玄](https://orderye.github.io/taixuan/about/): 源流、结构与首气、昼夜休咎、四占要义、五家注者介绍
+- [起卦占筮说明](https://tx.ayok.owo.name/divine/): 揲蓍法三十三策的完整步骤、铜钱法六掷定画规则、三表从违判定
+- [关于太玄](https://tx.ayok.owo.name/about/): 源流、结构与首气、昼夜休咎、四占要义、五家注者介绍
 
 ## 核心概念
 

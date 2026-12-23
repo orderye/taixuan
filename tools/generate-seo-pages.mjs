@@ -5,8 +5,8 @@
  * 直接抓取的静态页面：81 首详情、典籍总览、关于、起卦方法，并同步输出
  * robots.txt、sitemap.xml、llms.txt、llms-full.txt。
  *
- * 站点部署于 GitHub Pages 子路径 https://orderye.github.io/taixuan/，
- * 全部 canonical 与 sitemap 地址按该根路径生成；更换域名时只改 SITE_URL。
+ * 站点经 GitHub Pages 自定义域名 https://tx.ayok.owo.name 部署（CNAME 文件），
+ * 全部 canonical 与 sitemap 地址按该域名生成；更换域名时只改 SITE_URL 并同步 CNAME。
  * 运行：node tools/generate-seo-pages.mjs
  */
 import { execFileSync } from 'node:child_process';
@@ -19,7 +19,7 @@ import { esc } from '../src/core/lunar.js';
 import { ANNOTATOR_INFO, getAnnotations } from '../src/data/annotations.js';
 import { TAIXUAN_DATA } from '../src/data/shou-data.js';
 
-const SITE_URL = 'https://orderye.github.io/taixuan';
+const SITE_URL = 'https://tx.ayok.owo.name';
 const SITE_NAME = '太玄经';
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const OG_IMAGE = `${SITE_URL}/assets/images/og-default.jpg`;

@@ -49,4 +49,4 @@ Disallow: /
 User-agent: Amazonbot
 Disallow: /
 
-Sitemap: https://orderye.github.io/taixuan/sitemap.xml
+Sitemap: https://tx.ayok.owo.name/sitemap.xml
