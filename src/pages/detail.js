@@ -46,6 +46,7 @@ export function renderDetailPage(el, { params, query, router }) {
 
   el.innerHTML = `
     <section class="hero-banner-card">
+      <a class="bookmark-fab btn-outline" href="shou/${index}/" target="_blank" rel="noopener" id="btn-seo-static" style="text-decoration:none">静态原文页</a>
       <button type="button" class="bookmark-fab ${bookmarked ? 'active' : ''}" id="btn-bookmark">
         ${bookmarked ? '★ 已收藏' : '☆ 收藏'}
       </button>

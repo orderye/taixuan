@@ -122,6 +122,7 @@ export function renderAboutPage(el) {
         本应用依据扬雄《太玄经》通行本，参校司马光《集注太玄经》与黄宗羲《易学象数论·太玄蓍法》，全量校勘八十一首首辞、七百二十九赞辞测辞及五家全注。所有占筮与意图匹配均在本地浏览器完成，不上传任何隐私数据。
       </div>
       <a class="btn-outline" href="annotations.html" target="_blank" rel="noopener">打开独立长卷注释版（annotations.html）↗</a>
+      <a class="btn-outline" href="browse/" target="_blank" rel="noopener">典籍总览静态页 ↗</a>
     </section>
   `;
 

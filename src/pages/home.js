@@ -17,7 +17,10 @@ export function renderHomePage(el, { router }) {
 
   el.innerHTML = `
     <section class="home-hero">
-      <img class="home-hero-bg" src="assets/images/hero-bg.jpg" alt="" loading="lazy">
+      <picture>
+        <source srcset="assets/images/hero-bg.webp" type="image/webp">
+        <img class="home-hero-bg" src="assets/images/hero-bg.jpg" alt="太玄经长卷书法背景" width="1080" height="393" loading="lazy" decoding="async">
+      </picture>
       <div class="home-hero-overlay"></div>
       <div class="home-hero-inner">
         <div>

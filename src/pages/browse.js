@@ -87,6 +87,7 @@ export function renderBrowsePage(el, { router }) {
         <div class="shou-card-ci">${esc(s.ci)}</div>
         <div class="shou-card-foot">
           <span>第${s.index}首 · ${info.yinYang}</span>
+          <a class="seo-shou-link" href="shou/${s.index}/" target="_blank" rel="noopener" title="静态研读页">原文页</a>
           <span>${bookmarked ? '<span class="bookmark-dot" title="已收藏">★</span>' : esc(info.position)}</span>
         </div>
       </div>
